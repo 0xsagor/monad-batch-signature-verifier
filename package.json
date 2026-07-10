@@ -1,0 +1,10 @@
+{
+  "name": "monad-batch-signature-verifier",
+  "version": "1.0.0",
+  "description": "Multi-threaded transaction signature validation and verification matrix for Monad",
+  "main": "runBatchVerifier.js",
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "dotenv": "^16.4.5"
+  }
+}
